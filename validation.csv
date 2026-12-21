@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal case (synthetic row),accepted=1 quarantined=0 duplicates=0,accepted=1 quarantined=0 duplicates=0,PASS,terminal.png
+T02,Empty input,accepted=0 quarantined=0 duplicates=0,accepted=0 quarantined=0 duplicates=0,PASS,terminal.png
+T03,Invalid date 2026-02-30 (synthetic),accepted=0 quarantined=1 duplicates=0,accepted=0 quarantined=1 duplicates=0,PASS,terminal.png
+T04,Missing unit_price (synthetic),accepted=0 quarantined=1 duplicates=0,accepted=0 quarantined=1 duplicates=0,PASS,terminal.png
+T05,Exact duplicate (synthetic),accepted=1 quarantined=0 duplicates=1,accepted=1 quarantined=0 duplicates=1,PASS,terminal.png
+T06,Reconciliation on raw file,525,525,PASS,quality_log.csv

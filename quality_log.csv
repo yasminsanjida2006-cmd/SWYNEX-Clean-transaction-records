@@ -1,0 +1,8 @@
+check,count
+raw rows,525
+exact duplicates removed,25
+quarantined rows,17
+- with invalid date,10
+- with missing unit_price,8
+accepted rows,483
+duplicate order_id left in accepted,0
