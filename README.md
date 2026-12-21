@@ -14,7 +14,7 @@ Python, pandas, VS Code
 - Evidence: terminal.png
 
 ## Steps
-1. Removed exact duplicate rows, keeping the first copy.
+1. I Removed exact duplicate rows, keeping the first copy.
 2. Trimmed category labels and used Title case.
 3. Quarantined rows with an invalid date or missing unit_price.
 4. Calculated revenue = quantity x unit_price.
